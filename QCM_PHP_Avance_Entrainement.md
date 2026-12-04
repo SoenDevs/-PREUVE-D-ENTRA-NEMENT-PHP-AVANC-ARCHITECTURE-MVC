@@ -10,7 +10,7 @@
 - [ ] A. `raise`
 - [ ] B. `trigger`
 - [ ] C. `catch`
-- [ ] D. `throw`
+- [x] D. `throw`
 
 ---
 
@@ -18,14 +18,14 @@
 
 - [ ] A. Remplacer le constructeur de la classe
 - [ ] B. Supprimer automatiquement les objets en fin de script
-- [ ] C. Contrôler l'accès en lecture et valider les données avant de modifier la propriété
+- [x] C. Contrôler l'accès en lecture et valider les données avant de modifier la propriété
 - [ ] D. Rendre la propriété accessible sans instancier la classe
 
 ---
 
 ### 3. Dans une structure `try { ... } catch (Exception $e) { ... }`, que se passe-t-il si une exception est levée dans le bloc `try` ?
 
-- [ ] A. L'exécution du bloc `try` s'interrompt immédiatement et le programme passe dans le bloc `catch`
+- [x] A. L'exécution du bloc `try` s'interrompt immédiatement et le programme passe dans le bloc `catch`
 - [ ] B. Le reste du bloc `try` continue de s'exécuter normalement avant d'entrer dans le `catch`
 - [ ] C. Le bloc `catch` est ignoré et PHP continue à la ligne suivante
 - [ ] D. Le script redémarre depuis le début du bloc `try`
@@ -34,7 +34,7 @@
 
 ### 4. Dans un bloc `catch (Exception $e)`, quelle méthode permet de récupérer le texte du message d'erreur de l'exception ?
 
-- [ ] A. `$e->getMessage()`
+- [x] A. `$e->getMessage()`
 - [ ] B. `$e->getText()`
 - [ ] C. `$e->message()`
 - [ ] D. `$e->getError()`
@@ -46,7 +46,7 @@
 - [ ] A. Elle ne peut contenir aucune méthode implémentée
 - [ ] B. Elle ne peut pas posséder de constructeur
 - [ ] C. Toutes ses propriétés doivent obligatoirement être `private`
-- [ ] D. Elle ne peut pas être instanciée directement avec `new`
+- [x] D. Elle ne peut pas être instanciée directement avec `new`
 
 ---
 
@@ -54,7 +54,7 @@
 
 - [ ] A. Uniquement dans la classe parente elle-même
 - [ ] B. Depuis n'importe quel fichier du projet
-- [ ] C. Dans la classe parente et dans toutes ses classes filles
+- [x] C. Dans la classe parente et dans toutes ses classes filles
 - [ ] D. Uniquement via des méthodes statiques
 
 ---
@@ -62,7 +62,7 @@
 ### 7. Dans un modèle PHP, que signifie la déclaration `class Trip extends Database` ?
 
 - [ ] A. La classe `Database` hérite des méthodes de `Trip`
-- [ ] B. La classe `Trip` hérite des propriétés (`public`/`protected`) et méthodes de `Database`
+- [x] B. La classe `Trip` hérite des propriétés (`public`/`protected`) et méthodes de `Database`
 - [ ] C. La classe `Trip` remplace et supprime la classe `Database`
 - [ ] D. Les deux classes ne peuvent plus utiliser de constructeur
 
@@ -72,14 +72,14 @@
 
 - [ ] A. Lorsque l'objet est détruit en fin de script
 - [ ] B. Uniquement lorsqu'on appelle une méthode statique
-- [ ] C. Lors de l'instanciation d'un nouvel objet avec le mot-clé `new`
+- [x] C. Lors de l'instanciation d'un nouvel objet avec le mot-clé `new`
 - [ ] D. À chaque fois qu'on modifie une propriété de l'objet
 
 ---
 
 ### 9. Dans une application MVC en PHP, quel est le rôle principal du fichier routeur (ex. `router.php`) ?
 
-- [ ] A. Analyser l'URL demandée pour charger le contrôleur correspondant (ou une page 404 si la route n'existe pas)
+- [x] A. Analyser l'URL demandée pour charger le contrôleur correspondant (ou une page 404 si la route n'existe pas)
 - [ ] B. Exécuter directement les requêtes SQL `INSERT` et `UPDATE`
 - [ ] C. Générer les feuilles de style CSS de l'application
 - [ ] D. Chiffrer les mots de passe des utilisateurs
@@ -89,7 +89,7 @@
 ### 10. Dans une architecture MVC bien structurée, pourquoi évite-t-on d'écrire des requêtes SQL directement dans une vue ?
 
 - [ ] A. Parce que PHP interdit d'utiliser PDO dans un fichier contenant du HTML
-- [ ] B. Pour respecter la séparation des responsabilités et faciliter la maintenance du code
+- [x] B. Pour respecter la séparation des responsabilités et faciliter la maintenance du code
 - [ ] C. Parce que les requêtes SQL dans une vue sont exécutées deux fois
 - [ ] D. Pour réduire la taille des feuilles de style CSS
 
@@ -100,14 +100,14 @@
 - [ ] A. `redirect('Location: ...')`
 - [ ] B. `http_go('...')`
 - [ ] C. `route_to('...')`
-- [ ] D. `header('Location: ...')`
+- [x] D. `header('Location: ...')`
 
 ---
 
 ### 12. Quelle fonction PHP est recommandée pour échapper les caractères spéciaux HTML avant d'afficher une donnée saisie par un utilisateur dans une vue (protection contre les failles XSS) ?
 
 - [ ] A. `addslashes()`
-- [ ] B. `htmlspecialchars()`
+- [x] B. `htmlspecialchars()`
 - [ ] C. `md5()`
 - [ ] D. `trim()`
 
@@ -115,7 +115,7 @@
 
 ### 13. Quel est le principal avantage sécuritaire des requêtes préparées avec PDO ?
 
-- [ ] A. Elles protègent efficacement contre les injections SQL
+- [x] A. Elles protègent efficacement contre les injections SQL
 - [ ] B. Elles chiffrent automatiquement la base de données
 - [ ] C. Elles empêchent les attaques par déni de service (DDoS)
 - [ ] D. Elles évitent d'avoir à créer des clés étrangères
@@ -126,7 +126,7 @@
 
 - [ ] A. `PDO::PARAM_NUM`
 - [ ] B. `PDO::PARAM_STR`
-- [ ] C. `PDO::PARAM_INT`
+- [x] C. `PDO::PARAM_INT`
 - [ ] D. `PDO::PARAM_FLOAT`
 
 ---
@@ -134,7 +134,7 @@
 ### 15. Quelle est la différence principale entre `$stmt->fetch()` et `$stmt->fetchAll()` sur un objet `PDOStatement` ?
 
 - [ ] A. `fetch()` fonctionne uniquement avec `SELECT`, tandis que `fetchAll()` fonctionne avec `INSERT`
-- [ ] B. `fetch()` récupère une seule ligne de résultat, tandis que `fetchAll()` récupère toutes les lignes restantes dans un tableau
+- [x] B. `fetch()` récupère une seule ligne de résultat, tandis que `fetchAll()` récupère toutes les lignes restantes dans un tableau
 - [ ] C. `fetch()` retourne toujours un objet, tandis que `fetchAll()` retourne une chaîne JSON
 - [ ] D. Il n'y a aucune différence, ce sont deux alias identiques
 
@@ -145,7 +145,7 @@
 - [ ] A. `md5()`
 - [ ] B. `base64_encode()`
 - [ ] C. `htmlspecialchars()`
-- [ ] D. `password_hash()`
+- [x] D. `password_hash()`
 
 ---
 
@@ -153,14 +153,14 @@
 
 - [ ] A. À compresser les images PNG avant l'affichage
 - [ ] B. À sauvegarder automatiquement les formulaires dans la base de données
-- [ ] C. À capturer le rendu HTML d'une vue dans une variable (ex. `$content`) pour l'injecter ensuite dans le layout
+- [x] C. À capturer le rendu HTML d'une vue dans une variable (ex. `$content`) pour l'injecter ensuite dans le layout
 - [ ] D. À exécuter du code JavaScript côté serveur
 
 ---
 
 ### 18. En PHP, quel mot-clé permet d'importer une classe définie dans un autre espace de noms (namespace) afin de l'utiliser sans écrire son chemin complet à chaque fois ?
 
-- [ ] A. `use`
+- [x] A. `use`
 - [ ] B. `import`
 - [ ] C. `include_ns`
 - [ ] D. `from`
@@ -172,13 +172,13 @@
 - [ ] A. `auto_require()`
 - [ ] B. `include_class()`
 - [ ] C. `load_namespace()`
-- [ ] D. `spl_autoload_register()`
+- [x] D. `spl_autoload_register()`
 
 ---
 
 ### 20. En PHP orienté objet, que représente la pseudo-variable `$this` à l'intérieur d'une méthode d'une classe ?
 
 - [ ] A. La classe parente uniquement
-- [ ] B. L'instance courante (l'objet actuel) sur laquelle la méthode a été appelée
+- [x] B. L'instance courante (l'objet actuel) sur laquelle la méthode a été appelée
 - [ ] C. Le tableau global `$_POST`
 - [ ] D. Le fichier PHP actuellement exécuté
